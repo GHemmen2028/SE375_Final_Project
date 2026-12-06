@@ -1,4 +1,9 @@
 SE375 Final Project
+
+Project Video:
+
+        https://usarmywestpoint-my.sharepoint.com/:v:/g/personal/shawn_mclean_westpoint_edu/IQAz0wabe42WQbFNF7cbdyP2AfgiQJ3dc6gRgf8zWyCsB0I?e=tj0a0Q
+
 Project Overview: 
 
     The goal of this project is to conduct a screening experiment to identify which main factors (Hook Position, Stop Angle,
