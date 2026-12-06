@@ -1,4 +1,4 @@
-SE375 Final Project
+##SE375 Final Project
 Project Overview: 
 
     The goal of this project is to conduct a screening experiment to identify which main factors (Hook Position, Stop Angle,
@@ -33,13 +33,19 @@ Experimental Procedure:
     an accurate measurement of the distance, our group used the slow-motion recording capability on our phone's. We then recorded 
     those distances in an Excel that Chat-GPT made, which held the tests with the different combinations.
 
-Repository Organization: 
-    
+Repository Organization:    
 
+    In this repository you will find three different files. The first file you will look at is the code folder which holds all our R studio code which has the analysis on our data and the identification of the best data points in order to hit our target goal of 95 inches. Next, is our data folder which has the raw data we collected in an excel file. Finally, we have our ReadMe file which is used to explain all our findings and the project as a whole. 
+     
 Statistical Analysis: 
     
-
-Reproduction Instructions: 
+    Our group conducted a statistical analysis of our data using R Studio. To start we imported our experimental data from Excel and converted our independent variables into categorical factors. We then calculated our descriptive statistics, such as the mean, standard deviation and absolute deviation from our target distance of 95 inches for each treatment combination. 
+    Next, we conducted a ANOVA test to identify which factors and interactions had a statistically significant effect on projectile launch distance. Using a significance level of 0.05, we were able to see that stop angle, tension pin, projectile type and the interaction between tension pin and projectile type as statistically significant.
+    To assess the validity of our ANOVA model, we generated residual diagnostic plots and conducted a Shapiro-Wilk normality test. The test produced a W of 0.9758 and a p-value of 0.6717, providing insufficient evidence to reject the normality assumption. 
+    We then generated a main effects plot to visualize the influence of each factor on launch distance. We then developed a multiple linear regression model that incorporated all main effects and two-factor interactions. In this model the significant coefficients was the intercept, tension 4, projectile smooth, and the interaction between tension 4 and projectile smooth. 
+    Finally, we used our predictive model to estimate the launch distance of all 16 possible treatments. We calculated the absolute difference between each predicted distance and our target of 95 inches to identify that the most suitable Statapult configuration.
+    
+Reproduction Instructions:
     
 
 Results and Conclusions:
