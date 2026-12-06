@@ -46,12 +46,14 @@ Statistical Analysis:
     Finally, we used our predictive model to estimate the launch distance of all 16 possible treatments. We calculated the absolute difference between each predicted distance and our target of 95 inches to identify that the most suitable Statapult configuration.
     
 Reproduction Instructions:
-    In order to reproduce our analysis you will need to have R and RStudio. You will then need to download a copy of this repository to keep all data files together and in the same format. Install the packages titled: Then set your working directory: Session -> Set Working Directory -> Choose Directory, so that that R script uses the excel with the launch data. You will then need to save, and then run the entire R script. You may have to click 'ENTER' indivudually for each cell if R is taking too long to load the analysis.
+
+        In order to reproduce our analysis you will need to have R and RStudio. You will then need to download a copy of this repository to keep all data files together and in the same format. Install the packages required for your device. Then set your working directory: Session -> Set Working Directory -> Choose Directory, so that that R script uses the excel with the launch data (SE375 Project Proposal Excel.xlsx) . You will then need to save, and then run the entire R script. You may have to click 'ENTER' indivudually for each cell if R is taking too long to load the analysis.
 
 Results and Conclusions:
 
         
 
 Limitations:
+
     There are a few experimental errors that could have affected our results. To start, we captured the distance the ball travelled via video (on our smart phones) and we judged the distance by eye. If the catapult was turned in a slightly different direction this could have caused the ball to go farther from the tape measurer making it difficult to judge. It is also important to note that if the ball was pressed too hard into the catapult cup then it could get stuck. The age of the catapult could have affected our results as well, this includes the age of the wood and rubber bands because on one attempt the catapult snapped in half and we had to use another one. While we did keep the two types of balls constant, we noticed that different colored balls showed different results, this could have also been due to their age and how many times they were used before us. 
     Because this was a full factorial design, none of the two-factor interactions or main effects were cofounded with each other. In order to reduce risk, we randomized the run order for each launch, however, randomization does not eliminate those risks completely. 
