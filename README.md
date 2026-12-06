@@ -1,4 +1,4 @@
-##SE375 Final Project
+SE375 Final Project
 Project Overview: 
 
     The goal of this project is to conduct a screening experiment to identify which main factors (Hook Position, Stop Angle,
